@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="governanca-qualidade-4.0-banner.jpg" alt="Governança Qualidade 4.0 Banner" width="100%">
+  <img src="1795845939845.gif" alt="governança-qualidade-4.0 — Governança Corporativa, Qualidade Preditiva, Indústria 4.0 e IA" title="governança-qualidade-4.0 — Governança Corporativa, Qualidade Preditiva, Indústria 4.0 e IA" width="100%">
 </p>
 
 <p align="center">
