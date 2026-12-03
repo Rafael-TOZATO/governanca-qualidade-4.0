@@ -24,8 +24,6 @@ Este repositório adota controles automatizados de Governança 4.0 para assegura
 * **Fluxo Sem Atrito:** Dispensa de aprovações manuais redundantes com *auto-merge* habilitado para agilizar entregas.
 * **Integridade de Código:** Proteção de branch e bloqueio de *force pushes* para garantir a estabilidade da base principal.
 
----
-
 <p align="center">
   <b>Rafael Ornelas Tozato</b><br>
   Engenharia Química | Garantia da Qualidade | Governança 4.0
