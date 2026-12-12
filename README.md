@@ -42,3 +42,22 @@ Este repositório adota controles automatizados de Governança 4.0 para assegura
   <a href="https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209"><img src="https://img.shields.io/badge/Microsoft_Learn-Transcript-E0F2FE?style=flat-square&logo=microsoft&logoColor=0369A1&labelColor=F0F9FF" alt="Microsoft Learn"></a>
   <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=flat-square&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
 
+
+
+---
+
+## Pacote da habilidade para uso profissional
+
+O repositório também contém a habilidade operacional e seus recursos auxiliares:
+
+- [Instruções da habilidade](SKILL.md)
+- [Guia comercial](docs/GUIA-COMERCIAL.md)
+- [Guia de uso](docs/GUIA-DE-USO.md)
+- [Plano de validação](docs/VALIDACAO.md)
+- [Registro de não conformidade](templates/registro-nao-conformidade.md)
+- [Plano de auditoria](templates/plano-auditoria.md)
+- [Matriz de riscos](templates/matriz-riscos-processo.md)
+- [Catálogo de indicadores](templates/catalogo-indicadores.md)
+- [Caso didático simulado](examples/caso-didatico-nao-conformidade.md)
+
+Os modelos são estruturas em branco e o caso didático é fictício. Nenhum deles constitui evidência real de desempenho, certificação ou conformidade.
