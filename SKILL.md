@@ -5,7 +5,7 @@ license: Proprietary
 compatibility: "Agentes compatíveis com o padrão SKILL.md. Para análise de arquivos locais, requer acesso de leitura; para gerar ou editar entregáveis, requer permissão de gravação. Não exige API externa."
 metadata:
   author: "Rafael Ornelas Tozato"
-  version: "1.0.0"
+  version: "1.1.0"
   category: "quality-assurance"
   language: "pt-BR"
 ---
@@ -193,6 +193,25 @@ Ajustar ao pedido. Para análises completas, priorizar esta estrutura:
 7. **Governança:** papéis, controles e acompanhamento.
 8. **Limitações e validações:** pontos ainda não comprovados.
 
+## Recursos comerciais e modelos de trabalho
+
+A pasta `templates/` contém modelos editáveis para acelerar entregas. São estruturas iniciais, não registros preenchidos nem evidências de conformidade:
+
+- `templates/registro-nao-conformidade.md`: registro de ocorrência, contenção, investigação, ação corretiva e eficácia.
+- `templates/plano-auditoria.md`: planejamento, critérios, amostragem, evidências e relatório de achados.
+- `templates/matriz-riscos-processo.md`: avaliação estruturada de riscos e controles, sem pontuação automática presumida.
+- `templates/catalogo-indicadores.md`: dicionário de KPIs com fórmulas, fontes, frequência e limitações.
+
+A pasta `examples/` contém um caso didático inteiramente fictício, identificado como simulação. Não reutilizar números ou conclusões do exemplo como dados reais.
+
+### Regras de uso dos modelos
+
+1. Manter campos sem informação como `A definir`, `Não informado` ou `Não aplicável`, justificando quando necessário.
+2. Identificar explicitamente conteúdo simulado, hipótese, dado fornecido e evidência verificada.
+3. Não preencher nomes, datas, aprovações, metas, limites ou responsáveis por inferência.
+4. Adaptar os modelos ao procedimento, escopo, legislação e requisitos contratuais efetivamente aplicáveis.
+5. Submeter decisões de risco, segurança, produto e conformidade à aprovação dos responsáveis competentes.
+
 ## Modelos de solicitação
 
 - "Analise esta não conformidade e estruture contenção, investigação de causa, ação corretiva e verificação de eficácia."
@@ -200,6 +219,20 @@ Ajustar ao pedido. Para análises completas, priorizar esta estrutura:
 - "Monte um plano de auditoria interna com escopo, critérios, perguntas, evidências esperadas e classificação dos achados."
 - "Revise esta planilha de qualidade, valide os dados e proponha um painel de indicadores sem inventar valores."
 - "Estruture uma matriz de competências por função, requisito, nível esperado, evidência e necessidade de treinamento."
+
+## Controle de qualidade da entrega
+
+Antes de entregar qualquer artefato, aplicar esta verificação:
+
+- [ ] Escopo, processo e período estão identificados ou declarados como não informados.
+- [ ] Cada conclusão está vinculada a uma fonte ou identificada como hipótese.
+- [ ] Dados ausentes, inconsistentes e limitações estão explícitos.
+- [ ] Fórmulas, unidades, denominadores e regras de contagem foram conferidos.
+- [ ] Critérios de risco e aceitação foram fornecidos ou marcados como proposta sujeita à aprovação.
+- [ ] Ações têm critério verificável de conclusão e eficácia.
+- [ ] Nenhuma certificação, conformidade, auditoria ou aprovação foi presumida.
+- [ ] Dados pessoais e confidenciais foram minimizados.
+- [ ] Recomendações críticas indicam a necessidade de validação responsável.
 
 ## Limitações e salvaguardas
 
