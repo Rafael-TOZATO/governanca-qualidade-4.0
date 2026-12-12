@@ -23,3 +23,11 @@ jobs:
           python-version: "3.x"
       - name: Validate metadata, local links and distribution ZIP
         run: python scripts/validate_skill.py --output /tmp/industrial-quality-governance-4.0-agensi.zip
+
+      - name: Upload Agensi distribution package
+        uses: actions/upload-artifact@v4
+        with:
+          name: industrial-quality-governance-4.0-agensi
+          path: /tmp/industrial-quality-governance-4.0-agensi.zip
+          if-no-files-found: error
+          retention-days: 14
