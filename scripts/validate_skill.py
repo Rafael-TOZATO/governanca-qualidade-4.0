@@ -20,6 +20,7 @@ PACKAGE_FILES = (
     "examples/caso-didatico-nao-conformidade.md",
 )
 LOCAL_LINK = re.compile(r'!?\[[^\]]*\]\(([^)]+)\)')
+HTML_LOCAL_ATTR = re.compile(r"""(?:href|src)\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
 
 
 def fail(message: str) -> None:
@@ -49,9 +50,11 @@ def validate_local_links() -> int:
     for file_path in markdown_files:
         if not file_path.exists():
             continue
-        for target in LOCAL_LINK.findall(file_path.read_text(encoding="utf-8")):
+        source_text = file_path.read_text(encoding="utf-8")
+        targets = LOCAL_LINK.findall(source_text) + HTML_LOCAL_ATTR.findall(source_text)
+        for target in targets:
             target = target.strip().split()[0].strip("<>")
-            if not target or target.startswith(("http://", "https://", "mailto:", "#")):
+            if not target or target.startswith(("http://", "https://", "mailto:", "#", "data:")):
                 continue
             relative = target.split("#", 1)[0].split("?", 1)[0]
             if not relative:
