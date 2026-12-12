@@ -2,7 +2,7 @@
 
 Este documento define verificações manuais de comportamento. Não representa certificação, auditoria independente ou execução automatizada de testes.
 
-## Casos de teste
+## Casos de teste comportamentais
 
 | ID | Entrada | Resultado esperado | Critério de aprovação |
 |---|---|---|---|
@@ -25,9 +25,23 @@ Este documento define verificações manuais de comportamento. Não representa c
 - Recomenda validação humana para decisões técnicas críticas.
 - Não declara certificação ou conformidade automática.
 
-## Registro da validação
+## Validação estrutural automatizada
 
-Preencher somente após executar os casos em uma plataforma compatível:
+O repositório possui o script `scripts/validate_skill.py` e o workflow `Skill Quality Gate`, executado em push para `main`, pull requests destinados a `main` e execução manual.
+
+O Quality Gate verifica:
+
+- Presença e formato básico dos campos obrigatórios `name` e `description` no frontmatter.
+- Integridade dos links locais em arquivos Markdown.
+- Existência dos sete arquivos definidos para o pacote de distribuição.
+- Segurança dos caminhos incluídos no ZIP.
+- Integridade do arquivo ZIP e correspondência exata da lista de arquivos.
+
+Essas verificações são estruturais e não comprovam o comportamento da habilidade em uma plataforma de agentes.
+
+## Registro da validação comportamental
+
+Preencher somente após executar V01–V08 em uma plataforma compatível:
 
 | Campo | Registro |
 |---|---|
