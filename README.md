@@ -29,7 +29,6 @@ Este repositório adota princípios de governança para assegurar integridade do
 <p align="center">
   <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Hub Profissional"></a>
   <a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Tozato AI Core"></a>
-  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Executivo-PDF-BBF7D0?style=flat-square&logo=adobeacrobatreader&logoColor=14532D&labelColor=F0FDF4" alt="Currículo Executivo"></a>
   <a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-BAE6FD?style=flat-square&logo=linkedin&logoColor=0C4A6E&labelColor=F0F9FF" alt="LinkedIn"></a>
   <a href="https://github.com/Rafael-TOZATO"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="GitHub"></a>
   <br>
@@ -50,6 +49,7 @@ O repositório também contém a habilidade operacional e seus recursos auxiliar
 - [Instruções da habilidade](SKILL.md)
 - [Guia comercial](docs/GUIA-COMERCIAL.md)
 - [Guia de uso](docs/GUIA-DE-USO.md)
+- [Guia de empacotamento para Agensi](docs/EMPACOTAMENTO-AGENSI.md)
 - [Plano de validação](docs/VALIDACAO.md)
 - [Registro de não conformidade](templates/registro-nao-conformidade.md)
 - [Plano de auditoria](templates/plano-auditoria.md)
